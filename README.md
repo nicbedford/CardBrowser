@@ -6,7 +6,7 @@
 
 A Windows utility to query and view the contents of EMV (Chip & PIN) smart cards using PC/SC card readers.
 
-## 🎯 Overview
+## Overview
 
 EMV Card Browser is a desktop application that allows you to read and inspect the data stored on your EMV credit and debit cards. It provides detailed information about card metadata, cryptographic certificates, and transaction history—all without transmitting any data externally.
 
@@ -19,7 +19,7 @@ EMV Card Browser is a desktop application that allows you to read and inspect th
 - Detailed TLV (Tag-Length-Value) data parsing
 - XML export of card data for archival and analysis
 
-## 🏗️ Architecture
+## Architecture
 
 The project is organized into two main components:
 
@@ -37,13 +37,13 @@ A WinForms desktop application featuring:
 - XML serialization of card data structures
 - Self-updating capability with integrated version checking
 
-## 📋 Requirements
+## Requirements
 
 - **Windows Vista or later** (32-bit or 64-bit)
 - **PC/SC compliant card reader**
 - **.NET Framework 4.0+**
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Installation
 
@@ -61,7 +61,7 @@ Download the latest installer from [Releases](../../releases) and run the MSI pa
 4. Card data will be parsed and displayed in an interactive tree view
 5. Click **Export** to save card data as XML for further analysis
 
-## 🔍 Data Exploration
+## Data Exploration
 
 The TLV tree view presents card data hierarchically:
 
@@ -79,7 +79,7 @@ Each node includes:
 - **Value**: Hexadecimal representation
 - **Description**: Human-readable interpretation from EMV specs
 
-## 💾 Export Format
+## Export Format
 
 Card data can be exported to XML for integration with other systems:
 
@@ -96,7 +96,7 @@ Card data can be exported to XML for integration with other systems:
 </tlv>
 ```
 
-## 🛠️ Development
+## Development
 
 ### Building from Source
 
@@ -132,7 +132,7 @@ CardBrowser/
 - **Microsoft.NET Framework 4.0+**
 - **WiX Toolset** (for building installer)
 
-## 📚 Technical Details
+## Technical Details
 
 ### PC/SC Interop
 
